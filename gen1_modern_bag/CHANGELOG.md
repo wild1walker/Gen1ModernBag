@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.14.1
+
+- **Opening an item's menu in the PACK no longer stops the game** on Gold,
+  Silver and Crystal. Newer versions of the game read that menu's words off
+  the cartridge and stop at a row it has no word for, which PIN and UNPIN are.
+  They answer for themselves now.
+
 ## 1.14.0
 
 - **Runs on Gold, Silver and Crystal**, and does less there on purpose. Gold's
